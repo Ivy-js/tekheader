@@ -1,0 +1,53 @@
+{
+  "name": "tekheader",
+  "displayName": "Epitech Header",
+  "description": "Epitech Header for VSCode : https://epitech.eu/",
+  "version": "0.0.1",
+  "publisher": "ivy-js",
+  "icon": "teklogo.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ivy-js/tekheader"
+  },
+  "bugs": {
+    "url": "https://github.com/Ivy-js/tekheader/issues"
+  },
+  "homepage": "https://github.com/Ivy-js/tekheader",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.6.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "*"
+  ],
+  "main": "./out/src/extension",
+  "contributes": {
+    "commands": [
+      {
+        "command": "tekheader.insertHeader",
+        "title": "Insert Epitech (2025) header",
+        "when": "editorTextFocus"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "tekheader.insertHeader",
+        "key": "ctrl+alt+h",
+        "mac": "cmd+alt+h",
+        "when": "editorTextFocus"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "tsc -p ./",
+    "compile": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/vscode": "^1.6.0",
+    "typescript": "^5.0.0"
+  }
+}
