@@ -1,9 +1,9 @@
 {
-  "name": "tekheader",
+  "name": "EpitechHeader",
   "displayName": "Epitech Header",
   "description": "Epitech Header for VSCode : https://epitech.eu/",
-  "version": "0.0.1",
-  "publisher": "ivy-js",
+  "version": "0.0.2",
+  "publisher": "IvyJS",
   "icon": "teklogo.png",
   "repository": {
     "type": "git",

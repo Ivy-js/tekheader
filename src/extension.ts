@@ -72,7 +72,7 @@ const startUpdateOnSaveWatcher = (subscriptions: vscode.Disposable[]) =>
 
 export const activate = (context: vscode.ExtensionContext) => {
   const disposable = vscode.commands
-    .registerTextEditorCommand('ivyheader.insertHeader', insertHeaderHandler)
+    .registerTextEditorCommand('tekheader.insertHeader', insertHeaderHandler)
 
   context.subscriptions.push(disposable)
   startUpdateOnSaveWatcher(context.subscriptions)
